@@ -1,0 +1,23 @@
+Dobro dos numeros
+programa
+{
+    funcao inicio()
+    {
+        inteiro v[8]
+
+        // Lê os 8 valores
+        para (inteiro i = 0; i < 8; i++)
+        {
+            escreva("Digite o número " + (i + 1) + ": ")
+            leia(v[i])
+        }
+
+        // Mostra o dobro de cada valor
+        escreva("\nDobro dos números:\n")
+
+        para (inteiro i = 0; i < 8; i++)
+        {
+            escreva(v[i] + " x 2 = " + (v[i] * 2) + "\n")
+        }
+    }
+}

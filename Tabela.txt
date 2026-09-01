@@ -1,0 +1,32 @@
+Tabela
+programa
+{
+    funcao inicio()
+    {
+        inteiro m[3][3]
+        inteiro i, j
+
+        // Lê os valores da matriz
+        para (i = 0; i < 3; i++)
+        {
+            para (j = 0; j < 3; j++)
+            {
+                escreva("Digite m[" + i + "][" + j + "]: ")
+                leia(m[i][j])
+            }
+        }
+
+        // Mostra em formato de tabela
+        escreva("\nMatriz:\n")
+
+        para (i = 0; i < 3; i++)
+        {
+            para (j = 0; j < 3; j++)
+            {
+                escreva(m[i][j] + "\t")
+            }
+
+            escreva("\n")
+        }
+    }
+}

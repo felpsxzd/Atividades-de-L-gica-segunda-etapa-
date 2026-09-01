@@ -1,0 +1,35 @@
+Media da turma
+programa
+{
+    funcao inicio()
+    {
+        real notas[10]
+        real soma = 0.0
+        real media
+        inteiro cont = 0
+
+        // Lê as 10 notas e soma todas
+        para (inteiro i = 0; i < 10; i++)
+        {
+            escreva("Digite a nota " + (i + 1) + ": ")
+            leia(notas[i])
+
+            soma = soma + notas[i]
+        }
+
+        // Calcula a média
+        media = soma / 10
+
+        // Conta as notas maiores que a média
+        para (inteiro i = 0; i < 10; i++)
+        {
+            se (notas[i] > media)
+            {
+                cont = cont + 1
+            }
+        }
+
+        escreva("\nMédia da turma: " + media)
+        escreva("\nQuantidade de notas acima da média: " + cont)
+    }
+}
